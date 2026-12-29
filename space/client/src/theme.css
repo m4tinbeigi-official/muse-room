@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eaf4ff;
+  --surface: #ffffff;
+  --text: #16324f;
+  --dim: #5b7a99;
+  --border: #cfe4f7;
+  --accent: #0082fb;
+  --on-accent: #ffffff;
+  --radius: 16px;
+  --wall-top: #cde8ff;
+  --wall-bottom: #e8f5ff;
+  --floor: #e8c39a;
+  --floor-line: #d9ab77;
+  --desk: #b07a45;
+  --desk-top: #c98f57;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1c2e;
+    --surface: #142a42;
+    --text: #eaf4ff;
+    --dim: #93b4d4;
+    --border: #23405e;
+    --accent: #3ba0ff;
+    --on-accent: #ffffff;
+    --wall-top: #173a5c;
+    --wall-bottom: #1d476e;
+    --floor: #8a6238;
+    --floor-line: #75522e;
+    --desk: #7d5527;
+    --desk-top: #96682f;
+  }
+}
+
+body {
+  font-family: "Vazirmatn", Tahoma, system-ui, sans-serif;
+}
+
+@keyframes muse-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2.5%); }
+}
+
+@keyframes muse-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.12); }
+}
+
+@keyframes typing-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.35; }
+  30% { transform: translateY(-3px); opacity: 1; }
+}
+
+@keyframes status-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34, 160, 107, 0.45); }
+  70% { box-shadow: 0 0 0 6px rgba(34, 160, 107, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 160, 107, 0); }
+}
+
+@keyframes portal-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6%); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes zzz-float {
+  0% { transform: translateY(0) scale(0.8); opacity: 0; }
+  30% { opacity: 0.9; }
+  100% { transform: translateY(-140%) scale(1.15); opacity: 0; }
+}
+
+@keyframes screen-type {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+@keyframes lamp-glow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes bubble-pop {
+  from { transform: translateY(8%) scale(0.94); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes progress-shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+.muse-bob { animation: muse-bob 2.6s ease-in-out infinite; }
+.portal-spin { animation: portal-spin 14s linear infinite; }
+.float-slow { animation: float-slow 5s ease-in-out infinite; }
+.twinkle { animation: twinkle 2.8s ease-in-out infinite; }
+.sway { transform-origin: bottom center; animation: sway 4.5s ease-in-out infinite; }
+.zzz { animation: zzz-float 2.6s ease-in-out infinite; }
+.screen-line { animation: screen-type 1.6s ease-in-out infinite; }
+.lamp-glow { animation: lamp-glow 3.4s ease-in-out infinite; }
+.bubble-pop { animation: bubble-pop 0.45s ease-out both; }
+.progress-shimmer {
+  background-size: 200% 100%;
+  animation: progress-shimmer 2.2s linear infinite;
+}
+.muse-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: muse-blink 4.4s ease-in-out infinite;
+}
+.typing-dot { animation: typing-dot 1.2s ease-in-out infinite; }
+.status-working { animation: status-pulse 1.8s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .muse-bob, .muse-eyes, .typing-dot, .status-working,
+  .portal-spin, .float-slow, .twinkle, .sway, .zzz,
+  .screen-line, .lamp-glow, .bubble-pop, .progress-shimmer { animation: none; }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

@@ -1,0 +1,18 @@
+# Personal room data — never publish
+app.db
+app.db-shm
+app.db-wal
+blobs/
+
+# Build output & harness state
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+.harness/
+audits/
+node_modules/
+.xmds-icon
+
+# Misc
+*.log
+.DS_Store

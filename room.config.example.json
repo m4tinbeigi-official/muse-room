@@ -1,1 +1,41 @@
-{"muse":{"doing_now":"Coordinating your projects","name":"Your Muse"},"people":[{"name":"Friend","relation":"Close friend","their_muse":"Archer"}],"projects":[{"name":"Project A","status":"in_progress"},{"name":"Project B","status":"waiting_decision"}],"refresh":"hourly","subagents":[{"doing":"Working on it","name":"Subagent 1","project":"Project A"}]}
+{
+  "ownerName": "اسم تو",
+  "museName": "میوز",
+  "museStatus": "working",
+  "museTask": "الان داره چه کار می‌کنه؟",
+  "agents": [
+    {
+      "name": "ساب‌ایجنت نمونه",
+      "project": "پروژه نمونه",
+      "task": "کار فعلی ساب‌ایجنت",
+      "status": "working",
+      "color": "#22A06B"
+    }
+  ],
+  "people": [
+    {
+      "name": "دوست اول",
+      "museName": "Archer",
+      "note": "پروژه مشترک",
+      "status": "connected",
+      "look": "hat",
+      "color": "#22A06B"
+    },
+    {
+      "name": "دوست دوم",
+      "museName": "",
+      "note": "",
+      "status": "connected",
+      "look": "glasses",
+      "color": "#E8830C"
+    }
+  ],
+  "projects": [
+    {
+      "name": "پروژه نمونه",
+      "status": "active",
+      "note": "یک خط توضیح",
+      "progress": 40
+    }
+  ]
+}

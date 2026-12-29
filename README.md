@@ -1,61 +1,98 @@
 <div align="center">
 
-# 🌀 Muse Room — اتاق کار میوز
+# 🏠 اتاق کار میوز · Muse Work Room
 
-**See what your Muse is doing, right now — graphically.**
-**ببین میوزت همین الان داره چی کار می‌کنه؛ گرافیکی و زنده.**
+**یک اتاق زنده و گرافیکی برای میوزت — ببین الان دقیقاً داره چه کار می‌کنه.**
+**A live, graphical room for your Muse — see exactly what it is doing right now.**
 
-A simple, beautiful Space for [Muse](https://muse.ai) that turns your assistant's activity into a living room scene: your Muse at the main desk, subagents at project desks, and the people you're connected with on the wall.
-
-یک اسپیس ساده و خوشگل برای Muse که فعالیت دستیارت رو به یک اتاق زنده تبدیل می‌کنه: میوز اصلی پشت میز وسط، ساب‌ایجنت‌ها سر میز پروژه‌ها و آدم‌هایی که باهاشون در ارتباطی، قاب عکس روی دیوار.
+[![License: MIT](https://img.shields.io/badge/License-MIT-0082FB.svg)](LICENSE)
+[![Persian RTL](https://img.shields.io/badge/UI-Persian%20RTL%20·%20Vazirmatn-22a06b.svg)](#)
+[![Auto-refresh](https://img.shields.io/badge/Refresh-every%20hour-e8830c.svg)](#-همیشه-به‌روز)
+[![No personal data](https://img.shields.io/badge/Code-zero%20personal%20data-d94f70.svg)](#-حریم-خصوصی)
 
 </div>
 
 ---
 
-## ✨ What you see — چی می‌بینی
+## ✨ چی می‌بینی؟
 
-- **Main Muse** at the center desk, with a speech bubble of what it's doing right now
-- **Subagents** at their project desks — who is where, on which project, doing what
-- **Connected people** and their Muses as frames on the wall
-- **Characters in the room** — you and the people you're connected with appear automatically, each with their own look and name
-- **Projects** with status, below the scene
-- **Always up to date** — the room refreshes itself on a schedule and with one tap
-- **Editable** — change names, projects and people right inside the Space
-- **No personal data in the code** — your room is yours; the template is for everyone
+| | |
+|---|---|
+| 🧠 **میوز اصلی وسط اتاق** | حباب حرفش می‌گه الان دقیقاً مشغول چیه؛ وقتی کار می‌کنه تایپ می‌کنه، وقتی استراحته `Zzz`، وقتی منتظر توئه `!` |
+| 🪑 **ساب‌ایجنت‌ها سر میز پروژه‌ها** | هر ساب‌ایجنت یک میز داره با پلاک پروژه‌اش و حباب فکری که کار فعلیش رو نشون می‌ده |
+| 🧑 **خودت توی اتاق** | کاراکتر صاحب اتاق کنار میز اصلی ایستاده (ریک سانچز با موهای آبی و روپوش آزمایشگاه؛ بقیه کاراکتر عمومی خودشون رو می‌گیرن) |
+| 🖼️ **آدم‌های متصل روی طاقچه دیوار** | کاراکتر هر کسی که باهاش در ارتباطی، با ظاهر مخصوص خودش (کلاه، عینک، هدفون، پاپیون…)، اسم کامل، اسم میوزش و وضعیت اتصال — خودکار از داده‌ها ساخته می‌شه |
+| 📋 **تخته پروژه‌ها** | پیشرفت هر پروژه با درصد و نوار پیشرفت، هم روی دیوار اتاق هم پایین صفحه |
+| 🕰️ **اتاق زنده** | پنجره با آسمان تهران (روز / غروب / شب و ستاره)، ساعت دیواری واقعی، چراغی که شب روشن می‌شه، ریسه نور، کتابخونه، گلدون و هاله پورتال |
+| 🧾 **تایم‌لاین** | هر به‌روزرسانی یک خط توی تایم‌لاین اتاق ثبت می‌شه |
+| 🎨 **سه تم** | آبی میوز · پورتال سبز · شب — به‌علاوه حالت ارائه تمام‌صفحه |
 
-- **میوز اصلی** پشت میز وسط، با حبابِ کاری که همین الان انجام می‌ده
-- **ساب‌ایجنت‌ها** سر میز پروژه‌هاشون؛ کی کجاست، سر کدوم پروژه، چی کار می‌کنه
-- **آدم‌های متصل** و میوزهایشان، قاب عکس روی دیوار
-- **کاراکترها توی اتاق** — خودت و افرادی که باهاشون در ارتباطی خودکار با شکل و اسم خودشون میان توی اتاق
-- **پروژه‌ها** با وضعیت‌شون، پایین صحنه
-- **همیشه به‌روز** — اتاق خودش سر وقت تازه می‌شه و با یک دکمه هم دستی آپدیت می‌شه
-- **قابل ویرایش** — اسم‌ها، پروژه‌ها و آدم‌ها رو داخل خود اسپیس عوض کن
-- **بدون داده شخصی در کد** — اتاق تو مال خودته؛ قالب برای همه‌ست
+## 🔄 همیشه به‌روز
 
-## 🚀 Build your own room in 1 minute — اتاق خودت رو در یک دقیقه بساز
+- ⏰ **هر ساعت** میوز وضعیت واقعی رو خودش تازه می‌کنه: کار فعلی خودش، ساب‌ایجنت‌های فعال و پروژه‌هاشون، آدم‌های متصل و وضعیت و پیشرفت پروژه‌ها.
+- ↻ دکمه **«به‌روزرسانی»** هر لحظه همون کار رو فوری انجام می‌ده.
+- 🟢 نشانگر تازگی بالای صفحه می‌گه آخرین به‌روزرسانی کی بوده؛ اگه بیشتر از یک ساعت بگذره هشدار می‌ده.
+- 📡 صفحه خودش هر ۱۰ ثانیه داده تازه می‌گیره، بدون رفرش دستی.
 
-1. Open [Muse](https://muse.ai) and start a chat with your Muse.
-2. Paste the prompt from [`PROMPT.md`](PROMPT.md) — or just say:
+## 🚀 برای خودت راهش بنداز
 
-> «یک اسپیس بساز که تمامی فعالیت‌های میوز رو گرافیکی نشون بده؛ میوز اصلی توی اتاق کار، ساب‌ایجنت‌ها سر میز پروژه‌ها و آدم‌هایی که باهاشون در ارتباطم روی دیوار. خیلی ساده همه چیز رو نشون بده و همیشه آپدیت باشه.»
+### راه سریع — بده به میوزت
 
-3. Your Muse builds the Space, seeds it with your real projects and connections, and keeps it refreshed.
+این متن رو کپی کن و به میوز خودت بده:
 
-همین. میوزت اسپیس رو می‌سازه، با پروژه‌ها و ارتباط‌های واقعی خودت پرش می‌کنه و به‌روزش نگه می‌داره.
+> یک اسپیس به اسم «اتاق کار میوز» برایم بساز: یک اتاق گرافیکی و زنده که نشان بدهد تو (میوز اصلی) الان دقیقاً چه کاری انجام می‌دهی، هر ساب‌ایجنتی که می‌سازی سر کدام پروژه و مشغول چه کاری است، پروژه‌ها چقدر پیشرفت کرده‌اند و من با چه کسانی در ارتباطم. همه داده‌ها از داخل خود اسپیس قابل ویرایش باشند، یک تایم‌لاین از فعالیت‌ها داشته باشد و هر ساعت به‌صورت خودکار وضعیت واقعی الان را در آن به‌روز کنی. هیچ داده شخصی‌ای داخل کد نباشد تا بتوانم روی گیت‌هاب پابلیک منتشرش کنم و بقیه هم برای خودشان راهش بیندازند.
 
-## 🎛 Customize — شخصی‌سازی
+### راه فورک — از روی همین ریپو
 
-Copy [`room.config.example.json`](room.config.example.json), fill in your Muse's name, your projects and your people, and give it to your Muse. Everything in the room is editable later from inside the Space.
+1. این ریپو رو **Fork** کن.
+2. از میوزت بخواه از روی پوشه `space/` سورس فورک‌شده یک اسپیس برات بسازه.
+3. اولین بار که اسپیس باز می‌شه، **فرم راه‌اندازی** میاد: اسم تو، اسم میوزت، اولین پروژه و اولین آدم متصل — کمتر از یک دقیقه.
+4. از میوزت بخواه هر ساعت وضعیت اتاق رو به‌روز کنه (اکشن `requestRefresh` برای همین ساخته شده).
 
-فایل تنظیمات نمونه رو بردار، اسم میوزت، پروژه‌ها و آدم‌هات رو بنویس و بده به میوزت. بعداً هم همه‌چیز داخل خود اسپیس قابل ویرایشه.
+### انتقال اتاق
 
-## 💡 Ideas to make it yours — ایده‌ها
+از بخش «راه‌اندازی برای بقیه» داخل اسپیس می‌تونی پیکربندی اتاقت رو به‌صورت JSON دانلود کنی و توی هر اسپیس دیگه‌ای واردش کنی.
 
-20 upgrade ideas (isometric room, thought bubbles, portal entrances, decision bell, day/night room, phone widget, presentation mode…) live in [`IDEAS.md`](IDEAS.md). Pick numbers, tell your Muse, done.
+## 🧩 ساختار پروژه
 
-۲۰ ایده ارتقا توی [`IDEAS.md`](IDEAS.md) هست. شماره انتخاب کن، به میوزت بگو، تموم.
+```
+space/client/src/App.tsx    صحنه اتاق، کاراکترها، فرم‌ها، تایم‌لاین، راه‌اندازی و اشتراک‌گذاری
+space/client/src/theme.css  توکن‌های رنگ، فونت وزیرمتن و انیمیشن‌های اتاق
+space/server/src/actions.ts اکشن‌ها: getRoom · seedRoom · applySnapshot · requestRefresh · importRoom و ویرایش‌ها
+space/server/src/schema.ts  جدول‌ها: settings · agents · people · projects · activity
+space/drizzle/              مایگریشن‌های دیتابیس
+PROMPT.md                   متن آماده برای دادن به میوزت
+IDEAS.md                    بیست ایده برای خفن‌تر کردن اتاق
+room.config.example.json    نمونه پیکربندی اتاق
+```
 
-## 📄 License
+مدل داده عمداً عمومی طراحی شده — صاحب اتاق، میوز اصلی، ساب‌ایجنت‌ها، آدم‌ها و پروژه‌ها — تا هرکسی با داده خودش پرش کنه.
 
-MIT — use it, remix it, share your room.
+## 🔒 حریم خصوصی
+
+- هیچ اسم، پروژه یا داده شخصی‌ای داخل کد نیست؛ داده اول از فرم راه‌اندازی یا اکشن `seedRoom` میاد.
+- `app.db` و خروجی‌های build توی `.gitignore` هستن و نباید پوش بشن.
+- میوز فقط وضعیت واقعی رو گزارش می‌کنه؛ فعالیت ساختگی ثبت نمی‌شه.
+
+## 🛠️ توسعه
+
+این یک اسپیس TypeScript میوزه (React + اکشن‌های سرور + Drizzle/SQLite). برای تغییرش از میوزت بخواه اسپیس رو ویرایش کنه؛ بیلد و آدیت خودکار انجام می‌شه.
+
+---
+
+<div dir="ltr">
+
+## English
+
+**Muse Work Room** is a live, graphical room for your Muse assistant. Your main Muse sits at the center desk with a speech bubble saying exactly what it is doing; every subagent gets its own project desk with a thought bubble; the people you are connected with hang as frames on the wall; projects live on a whiteboard with progress bars. The window follows Tehran time (day / sunset / starry night), the wall clock is real, and the lamp turns on at night.
+
+- **Characters:** the owner stands in the room next to the main desk, and every connected person appears automatically as a distinct character (hat, glasses, headphones, bow, cap, scarf or star, each with its own color and full name) so you can tell who is who at a glance.
+- **Always fresh:** Muse refreshes the real state every hour (and on demand via the ↻ button), with a freshness badge and an activity timeline.
+- **Yours in a minute:** fork this repo, ask your Muse to build a Space from it, and fill the first-run setup form — or just paste the Persian prompt above to your Muse.
+- **Shareable:** zero personal data in the code, MIT licensed, config export/import as JSON.
+
+## License
+
+[MIT](LICENSE) — build your own room, share it, make it weirder. 🌀
+
+</div>

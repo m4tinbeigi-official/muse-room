@@ -1,0 +1,3 @@
+ALTER TABLE people ADD COLUMN look TEXT NOT NULL DEFAULT 'none';
+--> statement-breakpoint
+ALTER TABLE people ADD COLUMN color TEXT NOT NULL DEFAULT '#0082FB';

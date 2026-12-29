@@ -1,0 +1,8 @@
+{
+  "description": "A graphical live view of a Muse assistant's activity: the Muse character in a work room, its subagents at project desks, and the people the user is connected with.",
+  "entry": "client/dist/index.html",
+  "name": "اتاق کار میوز",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "muse-room"
+}
