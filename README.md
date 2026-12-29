@@ -18,6 +18,7 @@ A simple, beautiful Space for [Muse](https://muse.ai) that turns your assistant'
 - **Main Muse** at the center desk, with a speech bubble of what it's doing right now
 - **Subagents** at their project desks — who is where, on which project, doing what
 - **Connected people** and their Muses as frames on the wall
+- **Characters in the room** — you and the people you're connected with appear automatically, each with their own look and name
 - **Projects** with status, below the scene
 - **Always up to date** — the room refreshes itself on a schedule and with one tap
 - **Editable** — change names, projects and people right inside the Space
@@ -26,6 +27,7 @@ A simple, beautiful Space for [Muse](https://muse.ai) that turns your assistant'
 - **میوز اصلی** پشت میز وسط، با حبابِ کاری که همین الان انجام می‌ده
 - **ساب‌ایجنت‌ها** سر میز پروژه‌هاشون؛ کی کجاست، سر کدوم پروژه، چی کار می‌کنه
 - **آدم‌های متصل** و میوزهایشان، قاب عکس روی دیوار
+- **کاراکترها توی اتاق** — خودت و افرادی که باهاشون در ارتباطی خودکار با شکل و اسم خودشون میان توی اتاق
 - **پروژه‌ها** با وضعیت‌شون، پایین صحنه
 - **همیشه به‌روز** — اتاق خودش سر وقت تازه می‌شه و با یک دکمه هم دستی آپدیت می‌شه
 - **قابل ویرایش** — اسم‌ها، پروژه‌ها و آدم‌ها رو داخل خود اسپیس عوض کن
